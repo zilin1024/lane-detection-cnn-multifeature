@@ -1,0 +1,27 @@
+# MATLAB autosave / temp
+*.asv
+*.m~
+*.mex*
+slprj/
+codegen/
+
+# Generated datasets and raw datasets
+/data/TUSimple/
+/data/lane_patches/
+
+# Runtime outputs
+/outputs/*
+!/outputs/.gitkeep
+
+# Large or regenerated reports
+*.fig
+*.avi
+*.mp4
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
